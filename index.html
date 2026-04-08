@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Stats preview card component</title>
+  </head>
+  <body
+    class="bg-blue-950 min-h-screen min-w-screen flex items-center justify-center"
+  >
+    <div
+      class="cont w-[300px] md:w-[1000px] h-[872px] md:h-[400px] bg-indigo-950 rounded-lg flex flex-col-reverse md:flex-row"
+    >
+      <div
+        class="left w-[100%] md:w-[50%] p-8 flex flex-col justify-center gap-6 md:ml-8 items-center text-center md:text-start"
+      >
+        <h1 class="text-white font-bold text-4xl">
+          Get <span class="text-purple-500">insights</span> that help
+          <br class="hidden md:block" />your business grow.
+        </h1>
+        <p class="text-white">
+          Discover the benefits of data analytics and make <br />better
+          decisions regarding revenue, customer <br />experience, and overall
+          efficiency.
+        </p>
+        <div
+          class="rate flex items-center gap-10 text-white flex-col md:flex-row"
+        >
+          <div class="stat">
+            <h2 class="text-3xl font-bold">10k+</h2>
+            <p>Companies</p>
+          </div>
+          <div class="stat">
+            <h2 class="text-3xl font-bold">314</h2>
+            <p>Templates</p>
+          </div>
+          <div class="stat">
+            <h2 class="text-3xl font-bold">12m+</h2>
+            <p>Queries</p>
+          </div>
+        </div>
+      </div>
+      <div class="right w-[50% ] relative rounded-r-lg overflow-hidden">
+        <div class="bg-purple-900/70 w-full h-full absolute"></div>
+        <div class="flex-1 w-full flex justify-center md:justify-end">
+          <picture>
+            <source
+              media="(min-width: 768px)"
+              srcset="images/image-header-desktop.jpg"
+            />
+
+            <img
+              src="images/image-header-mobile.jpg"
+              alt="Remote work hero image"
+              class="block max-w-full h-auto"
+            />
+          </picture>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
